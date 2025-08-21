@@ -1,0 +1,56 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 1rem;
+}
+
+/* 1rem = 16px som standard, rem referer til font-size som er bestemt i rooten
+1em = 16px som standard, em referer til elementets nermeste parents font-size  */
+
+.container {
+  display: block;
+}
+
+.grid-item {
+  background: pink;
+  padding: 1rem;
+}
+
+/* Basic grid layout
+ */
+/* .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+} */
+
+/* bruk av repeat for å autogenerere større gridder
+ */
+
+/* .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+} */
+
+.grid {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "sidebar content content"
+    "footer footer footer";
+  grid-template-columns: 200px 1fr 1fr;
+  gap: 1rem;
+}
+
+.grid-item1 {
+  grid-area: header;
+}
+
+.grid-item4 {
+  grid-area: content;
+}
+
+.grid-item2 {
+  grid-area: footer;
+}
